@@ -1,1 +1,1 @@
-PowerPoint Link - A Smart Assistant for running multiple PowerPoint shows
+PowerPoint Link - A Smart Assistant for running multiple, sequential PowerPoint shows
