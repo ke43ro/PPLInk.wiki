@@ -10,6 +10,7 @@ The export feature creates a tab-delimited text file in the Documents folder con
 The import feature is intended mainly to ease installation on a new system and will allow the user to transfer the "Selected" state, the "Inactive" state and "Alternative Text".  NB: PPLink does not use the Selected option currently.  It was included in the design to reduce browsing and search time, but experience with the prototype (named Projection Helper - ProHelp) has shown that the search is instantaneous and the complication was not included in the design of PPLink.
 
 There are extensive options available:
+
 **Selected Flag**
 * Remove my Selected flags if the matching file in the Import list is not Selected
 * Set my Selected flags if the matching file in the Import list is Selected
